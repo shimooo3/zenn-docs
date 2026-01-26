@@ -69,3 +69,11 @@ https://github.com/huggingface/diffusers/discussions/6671
 distributed_type: 'NO' 
 ```
 小文字のnoはダメ
+
+## ライブラリは最新バージョンがいいというわけでもない
+```
+transformers==4.44.2
+numpy < 2.0.0
+setuptools < 70.0.0
+moviepy < 2.0.0
+```
